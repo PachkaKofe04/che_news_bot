@@ -1,0 +1,22 @@
+# venv
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Env
+.env
+
+# VS Code
+.vscode/
+
+# misc
+.idea/
+*.log
+
+# runtime data
+data/subscribers.json
